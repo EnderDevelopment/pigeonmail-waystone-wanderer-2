@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": "aeromail:pigeon_post",
+    "title": "Aeromail",
+    "description": "Open the skies: craft a Pigeon Post",
+    "frame": "task",
+    "background": "minecraft:textures/block/barrel_top.png"
+  },
+  "criteria": {
+    "post": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "aeromail:pigeon_post"
+          }
+        ]
+      }
+    }
+  }
+}

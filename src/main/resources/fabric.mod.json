@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "aeromail",
+  "version": "1.0.0",
+  "name": "Aeromail",
+  "description": "Send items between bases with carrier pigeons and travel through feather waypoints. A small dragon-themed advancement line ties it together.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.enderdevelopment.aeromail.AeromailMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

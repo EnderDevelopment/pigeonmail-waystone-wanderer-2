@@ -1,0 +1,14 @@
+{
+  "parent": "aeromail:root",
+  "display": {
+    "icon": "aeromail:feather_parcel",
+    "title": "Wing and a Prayer",
+    "description": "Send a Feather Parcel through a Pigeon Post",
+    "frame": "task"
+  },
+  "criteria": {
+    "sent": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

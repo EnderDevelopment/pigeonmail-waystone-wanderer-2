@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:feather",
+    "minecraft:ender_pearl",
+    "minecraft:gold_ingot"
+  ],
+  "result": {
+    "id": "aeromail:waypoint_feather",
+    "count": 1
+  }
+}

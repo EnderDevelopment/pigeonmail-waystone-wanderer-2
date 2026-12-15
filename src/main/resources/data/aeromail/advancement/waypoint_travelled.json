@@ -1,0 +1,14 @@
+{
+  "parent": "aeromail:root",
+  "display": {
+    "icon": "aeromail:waypoint_feather",
+    "title": "Featherweight Traveler",
+    "description": "Attune and use a Waypoint Feather",
+    "frame": "goal"
+  },
+  "criteria": {
+    "travelled": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

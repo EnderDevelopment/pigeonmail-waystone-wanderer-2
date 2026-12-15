@@ -1,0 +1,25 @@
+{
+  "parent": "aeromail:stronghold",
+  "display": {
+    "icon": "minecraft:dragon_head",
+    "title": "First Flight of the Dragon",
+    "description": "Defeat your first dragon; the postal service is now inter-dimensional",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "dragon": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:ender_dragon"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

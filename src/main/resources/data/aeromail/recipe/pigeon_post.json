@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SPS",
+    "PBP",
+    "SPS"
+  ],
+  "key": {
+    "S": "minecraft:stick",
+    "P": "minecraft:feather",
+    "B": "minecraft:barrel"
+  },
+  "result": {
+    "id": "aeromail:pigeon_post",
+    "count": 1
+  }
+}

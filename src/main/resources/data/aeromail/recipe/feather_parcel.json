@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:feather",
+    "minecraft:lead"
+  ],
+  "result": {
+    "id": "aeromail:feather_parcel",
+    "count": 2
+  }
+}
